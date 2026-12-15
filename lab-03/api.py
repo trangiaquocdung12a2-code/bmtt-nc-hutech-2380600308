@@ -139,3 +139,7 @@ def playfair_decrypt():
         elif c1 == c2: res += matrix[(r1-1)%5][c1] + matrix[(r2-1)%5][c2]
         else: res += matrix[r1][c2] + matrix[r2][c1]
     return jsonify({'decrypted_message': res})
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000, debug=True)
+
